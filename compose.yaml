@@ -1,5 +1,0 @@
-services:
-  nonz:
-    build: .
-    restart: unless-stopped
-    init: true
